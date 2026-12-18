@@ -1,0 +1,99 @@
+===== cold (599.616 ms) =====
+
+   • Packages in scope: @benchmark/core, @benchmark/ui, @benchmark/web
+   • Running test in 3 packages
+   • Remote caching disabled
+
+@benchmark/ui:test: cache miss, executing f8e9b8bc33c2b4f8
+@benchmark/web:test: cache miss, executing 238b9ceb7351521c
+@benchmark/core:test: cache miss, executing b2c5dba1af7656d2
+@benchmark/ui:test: $ vp test
+@benchmark/core:test: $ vp test
+@benchmark/web:test: $ vp test
+@benchmark/core:test: 
+@benchmark/web:test: 
+@benchmark/ui:test: 
+@benchmark/core:test:  RUN  v5.1.2 <repo>/packages/core
+@benchmark/core:test: 
+@benchmark/web:test:  RUN  v5.1.2 <repo>/apps/web
+@benchmark/web:test: 
+@benchmark/ui:test:  RUN  v5.1.2 <repo>/packages/ui
+@benchmark/ui:test: 
+@benchmark/web:test:  ✓ src/data.test.ts (1 test) 2ms
+@benchmark/web:test: 
+@benchmark/web:test:  Test Files  1 passed (1)
+@benchmark/web:test:       Tests  1 passed (1)
+@benchmark/web:test:    Start at  21:24:02
+@benchmark/web:test:    Duration  197ms (transform 64%, import 19%, worker 12%, tests 4%, environment 1%)
+@benchmark/core:test:  ✓ src/numbers.test.ts (2 tests) 2ms
+@benchmark/ui:test:  ✓ src/escape.test.ts (1 test) 2ms
+@benchmark/web:test: 
+@benchmark/core:test:  ✓ src/collections.test.ts (2 tests) 2ms
+@benchmark/core:test: 
+@benchmark/core:test:  Test Files  2 passed (2)
+@benchmark/core:test:       Tests  4 passed (4)
+@benchmark/core:test:    Start at  21:24:02
+@benchmark/core:test:    Duration  204ms (transform 63%, import 21%, worker 12%, tests 4%, environment 1%)
+@benchmark/core:test: 
+@benchmark/ui:test:  ✓ src/dashboard.test.ts (1 test) 2ms
+@benchmark/ui:test: 
+@benchmark/ui:test:  Test Files  2 passed (2)
+@benchmark/ui:test:       Tests  2 passed (2)
+@benchmark/ui:test:    Start at  21:24:02
+@benchmark/ui:test:    Duration  216ms (transform 70%, import 20%, worker 5%, tests 4%)
+@benchmark/ui:test: 
+
+ Tasks:    3 successful, 3 total
+Cached:    0 cached, 3 total
+  Time:    546ms 
+
+
+===== immediate hit (60.868 ms) =====
+
+   • Packages in scope: @benchmark/core, @benchmark/ui, @benchmark/web
+   • Running test in 3 packages
+   • Remote caching disabled
+
+@benchmark/core:test: cache hit, replaying logs b2c5dba1af7656d2
+@benchmark/web:test: cache hit, replaying logs 238b9ceb7351521c
+@benchmark/core:test: $ vp test
+@benchmark/core:test: 
+@benchmark/core:test:  RUN  v5.1.2 <repo>/packages/core
+@benchmark/core:test: 
+@benchmark/core:test:  ✓ src/numbers.test.ts (2 tests) 2ms
+@benchmark/core:test:  ✓ src/collections.test.ts (2 tests) 2ms
+@benchmark/core:test: 
+@benchmark/core:test:  Test Files  2 passed (2)
+@benchmark/core:test:       Tests  4 passed (4)
+@benchmark/core:test:    Start at  21:24:02
+@benchmark/core:test:    Duration  204ms (transform 63%, import 21%, worker 12%, tests 4%, environment 1%)
+@benchmark/ui:test: cache hit, replaying logs f8e9b8bc33c2b4f8
+@benchmark/web:test: $ vp test
+@benchmark/web:test: 
+@benchmark/web:test:  RUN  v5.1.2 <repo>/apps/web
+@benchmark/web:test: 
+@benchmark/web:test:  ✓ src/data.test.ts (1 test) 2ms
+@benchmark/web:test: 
+@benchmark/web:test:  Test Files  1 passed (1)
+@benchmark/web:test:       Tests  1 passed (1)
+@benchmark/web:test:    Start at  21:24:02
+@benchmark/web:test:    Duration  197ms (transform 64%, import 19%, worker 12%, tests 4%, environment 1%)
+@benchmark/core:test: 
+@benchmark/ui:test: $ vp test
+@benchmark/ui:test: 
+@benchmark/web:test: 
+@benchmark/ui:test:  RUN  v5.1.2 <repo>/packages/ui
+@benchmark/ui:test: 
+@benchmark/ui:test:  ✓ src/escape.test.ts (1 test) 2ms
+@benchmark/ui:test:  ✓ src/dashboard.test.ts (1 test) 2ms
+@benchmark/ui:test: 
+@benchmark/ui:test:  Test Files  2 passed (2)
+@benchmark/ui:test:       Tests  2 passed (2)
+@benchmark/ui:test:    Start at  21:24:02
+@benchmark/ui:test:    Duration  216ms (transform 70%, import 20%, worker 5%, tests 4%)
+@benchmark/ui:test: 
+
+ Tasks:    3 successful, 3 total
+Cached:    3 cached, 3 total
+  Time:    7ms >>> FULL TURBO
+

@@ -1,0 +1,81 @@
+===== cold (1133.994 ms) =====
+
+   • Packages in scope: @benchmark/core, @benchmark/ui, @benchmark/web
+   • Running build in 3 packages
+   • Remote caching disabled
+
+@benchmark/core:build: cache miss, executing 2ae926d3df434c51
+@benchmark/core:build: $ vp build
+@benchmark/core:build: transforming...
+@benchmark/core:build: ✓ 6 modules transformed.
+@benchmark/core:build: rendering chunks...
+@benchmark/core:build: computing gzip size...
+@benchmark/core:build: dist/index.js  1.15 kB │ gzip: 0.58 kB
+@benchmark/core:build: 
+@benchmark/core:build: ✓ built in 8ms
+@benchmark/ui:build: cache miss, executing c13c9aab2f375089
+@benchmark/ui:build: $ vp build
+@benchmark/ui:build: transforming...
+@benchmark/ui:build: ✓ 11 modules transformed.
+@benchmark/ui:build: rendering chunks...
+@benchmark/ui:build: computing gzip size...
+@benchmark/ui:build: dist/index.js  1.54 kB │ gzip: 0.73 kB
+@benchmark/ui:build: 
+@benchmark/ui:build: ✓ built in 9ms
+@benchmark/web:build: cache miss, executing ac2e9f7dbba9eae6
+@benchmark/web:build: $ vp build
+@benchmark/web:build: transforming...
+@benchmark/web:build: ✓ 16 modules transformed.
+@benchmark/web:build: rendering chunks...
+@benchmark/web:build: computing gzip size...
+@benchmark/web:build: dist/index.html                 0.41 kB │ gzip: 0.27 kB
+@benchmark/web:build: dist/assets/index-Brdkw7Qw.css  0.34 kB │ gzip: 0.24 kB
+@benchmark/web:build: dist/assets/index-DAseqUQM.js   1.85 kB │ gzip: 0.96 kB
+@benchmark/web:build: 
+@benchmark/web:build: ✓ built in 81ms
+
+ Tasks:    3 successful, 3 total
+Cached:    0 cached, 3 total
+  Time:    1.073s 
+
+
+===== immediate hit (65.908 ms) =====
+
+   • Packages in scope: @benchmark/core, @benchmark/ui, @benchmark/web
+   • Running build in 3 packages
+   • Remote caching disabled
+
+@benchmark/core:build: cache hit, replaying logs 2ae926d3df434c51
+@benchmark/core:build: $ vp build
+@benchmark/core:build: transforming...
+@benchmark/core:build: ✓ 6 modules transformed.
+@benchmark/core:build: rendering chunks...
+@benchmark/core:build: computing gzip size...
+@benchmark/core:build: dist/index.js  1.15 kB │ gzip: 0.58 kB
+@benchmark/core:build: 
+@benchmark/core:build: ✓ built in 8ms
+@benchmark/ui:build: cache hit, replaying logs c13c9aab2f375089
+@benchmark/ui:build: $ vp build
+@benchmark/ui:build: transforming...
+@benchmark/ui:build: ✓ 11 modules transformed.
+@benchmark/ui:build: rendering chunks...
+@benchmark/ui:build: computing gzip size...
+@benchmark/ui:build: dist/index.js  1.54 kB │ gzip: 0.73 kB
+@benchmark/ui:build: 
+@benchmark/ui:build: ✓ built in 9ms
+@benchmark/web:build: cache hit, replaying logs ac2e9f7dbba9eae6
+@benchmark/web:build: $ vp build
+@benchmark/web:build: transforming...
+@benchmark/web:build: ✓ 16 modules transformed.
+@benchmark/web:build: rendering chunks...
+@benchmark/web:build: computing gzip size...
+@benchmark/web:build: dist/index.html                 0.41 kB │ gzip: 0.27 kB
+@benchmark/web:build: dist/assets/index-Brdkw7Qw.css  0.34 kB │ gzip: 0.24 kB
+@benchmark/web:build: dist/assets/index-DAseqUQM.js   1.85 kB │ gzip: 0.96 kB
+@benchmark/web:build: 
+@benchmark/web:build: ✓ built in 81ms
+
+ Tasks:    3 successful, 3 total
+Cached:    3 cached, 3 total
+  Time:    10ms >>> FULL TURBO
+

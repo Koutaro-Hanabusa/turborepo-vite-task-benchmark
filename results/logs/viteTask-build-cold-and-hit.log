@@ -1,0 +1,65 @@
+===== cold (551.410 ms) =====
+~/packages/core$ vp build
+transforming...
+✓ 6 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.js  1.15 kB │ gzip: 0.58 kB
+
+✓ built in 8ms
+
+~/packages/ui$ vp build
+transforming...
+✓ 11 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.js  1.54 kB │ gzip: 0.73 kB
+
+✓ built in 8ms
+
+~/apps/web$ vp build
+transforming...
+✓ 16 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                 0.41 kB │ gzip: 0.27 kB
+dist/assets/index-Brdkw7Qw.css  0.34 kB │ gzip: 0.24 kB
+dist/assets/index-DAseqUQM.js   1.85 kB │ gzip: 0.96 kB
+
+✓ built in 17ms
+
+---
+vp run: 0/3 cache hit (0%), 3/3 successful. (Run `vp run --last-details` for full details)
+
+===== immediate hit (107.086 ms) =====
+~/packages/core$ vp build ◉ cache hit, replaying
+transforming...
+✓ 6 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.js  1.15 kB │ gzip: 0.58 kB
+
+✓ built in 8ms
+
+~/packages/ui$ vp build ◉ cache hit, replaying
+transforming...
+✓ 11 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.js  1.54 kB │ gzip: 0.73 kB
+
+✓ built in 8ms
+
+~/apps/web$ vp build ◉ cache hit, replaying
+transforming...
+✓ 16 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                 0.41 kB │ gzip: 0.27 kB
+dist/assets/index-Brdkw7Qw.css  0.34 kB │ gzip: 0.24 kB
+dist/assets/index-DAseqUQM.js   1.85 kB │ gzip: 0.96 kB
+
+✓ built in 17ms
+
+---
+vp run: 3/3 cache hit (100%), 3/3 successful, 438ms saved. (Run `vp run --last-details` for full details)

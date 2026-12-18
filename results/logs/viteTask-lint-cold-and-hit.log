@@ -1,0 +1,31 @@
+===== cold (251.364 ms) =====
+~/apps/web$ vp lint .
+~/packages/ui$ vp lint .
+~/packages/core$ vp lint .
+Found 0 warnings and 0 errors.
+Finished in 81ms on 4 files with 96 rules using 10 threads.
+Found 0 warnings and 0 errors.
+Finished in 81ms on 9 files with 96 rules using 10 threads.
+
+
+Found 0 warnings and 0 errors.
+Finished in 104ms on 9 files with 96 rules using 10 threads.
+
+---
+vp run: 0/3 cache hit (0%), 3/3 successful. (Run `vp run --last-details` for full details)
+
+===== immediate hit (107.404 ms) =====
+~/packages/core$ vp lint . ◉ cache hit, replaying
+Found 0 warnings and 0 errors.
+Finished in 104ms on 9 files with 96 rules using 10 threads.
+
+~/packages/ui$ vp lint . ◉ cache hit, replaying
+Found 0 warnings and 0 errors.
+Finished in 81ms on 9 files with 96 rules using 10 threads.
+
+~/apps/web$ vp lint . ◉ cache hit, replaying
+Found 0 warnings and 0 errors.
+Finished in 81ms on 4 files with 96 rules using 10 threads.
+
+---
+vp run: 3/3 cache hit (100%), 3/3 successful, 442ms saved. (Run `vp run --last-details` for full details)

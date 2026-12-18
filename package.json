@@ -1,0 +1,28 @@
+{
+  "name": "turborepo-vite-task-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/core",
+    "packages/ui",
+    "apps/web"
+  ],
+  "type": "module",
+  "scripts": {
+    "benchmark": "node scripts/benchmark.mjs",
+    "turbo:lint": "turbo run lint --cache=local:rw --cache-dir=.cache/turbo",
+    "turbo:fmt": "turbo run fmt --cache=local:rw --cache-dir=.cache/turbo",
+    "turbo:test": "turbo run test --cache=local:rw --cache-dir=.cache/turbo",
+    "turbo:build": "turbo run build --cache=local:rw --cache-dir=.cache/turbo",
+    "vite-task:lint": "vp run -r --parallel --cache lint",
+    "vite-task:fmt": "vp run -r --parallel --cache fmt",
+    "vite-task:test": "vp run -r --parallel --cache test",
+    "vite-task:build": "vp run -r --cache build"
+  },
+  "devDependencies": {
+    "pnpm": "12.6.0",
+    "turbo": "2.11.5",
+    "vite-plus": "1.9.0"
+  },
+  "packageManager": "pnpm@12.6.0"
+}

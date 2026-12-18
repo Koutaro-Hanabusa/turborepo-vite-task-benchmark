@@ -1,0 +1,54 @@
+{
+  "runners": {
+    "turbo": {
+      "build": {
+        "coldDurationMs": 1133.994,
+        "hitDurationMs": 65.908,
+        "hitLog": "results/logs/turbo-build-cold-and-hit.log",
+        "artifactCount": 5,
+        "artifactSha256": "c61742301f58b884ca59f8b87a15fbd2797e078880c14709ffbf24465c1fad9e",
+        "restoredAfterDistRemoval": true
+      },
+      "lint": {
+        "coldDurationMs": 457.516,
+        "hitDurationMs": 66.817,
+        "hitLog": "results/logs/turbo-lint-cold-and-hit.log"
+      },
+      "fmt": {
+        "coldDurationMs": 602.744,
+        "hitDurationMs": 61.804,
+        "hitLog": "results/logs/turbo-fmt-cold-and-hit.log"
+      },
+      "test": {
+        "coldDurationMs": 599.616,
+        "hitDurationMs": 60.868,
+        "hitLog": "results/logs/turbo-test-cold-and-hit.log"
+      }
+    },
+    "viteTask": {
+      "build": {
+        "coldDurationMs": 551.41,
+        "hitDurationMs": 107.086,
+        "hitLog": "results/logs/viteTask-build-cold-and-hit.log",
+        "artifactCount": 5,
+        "artifactSha256": "c61742301f58b884ca59f8b87a15fbd2797e078880c14709ffbf24465c1fad9e",
+        "restoredAfterDistRemoval": true
+      },
+      "lint": {
+        "coldDurationMs": 251.364,
+        "hitDurationMs": 107.404,
+        "hitLog": "results/logs/viteTask-lint-cold-and-hit.log"
+      },
+      "fmt": {
+        "coldDurationMs": 243.399,
+        "hitDurationMs": 108.977,
+        "hitLog": "results/logs/viteTask-fmt-cold-and-hit.log"
+      },
+      "test": {
+        "coldDurationMs": 460.894,
+        "hitDurationMs": 109.616,
+        "hitLog": "results/logs/viteTask-test-cold-and-hit.log"
+      }
+    }
+  }
+}

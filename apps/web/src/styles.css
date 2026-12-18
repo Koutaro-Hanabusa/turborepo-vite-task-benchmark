@@ -1,0 +1,29 @@
+:root {
+  color: #1f2937;
+  font-family: system-ui, sans-serif;
+  background: #f8fafc;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  width: min(54rem, calc(100% - 3rem));
+  margin: 4rem auto;
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 1rem;
+}
+
+.metric-card {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.75rem;
+  background: white;
+}

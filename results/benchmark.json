@@ -1,0 +1,1702 @@
+{
+  "environment": {
+    "arch": "arm64",
+    "macosProductVersion": "27.0.1",
+    "node": "v24.20.0",
+    "osRelease": "27.0.0",
+    "platform": "darwin",
+    "pnpm": "12.6.0",
+    "turbo": "2.11.5",
+    "vitePlus": "1.9.0"
+  },
+  "protocol": {
+    "capture": "stdout and stderr captured in memory",
+    "cache": "local only",
+    "measurementsPerRunner": 30,
+    "order": "alternating AB/BA pairs; A=turbo, B=viteTask",
+    "p95": "nearest-rank",
+    "stdev": "population",
+    "warmupsPerRunner": 3
+  },
+  "verification": {
+    "runners": {
+      "turbo": {
+        "build": {
+          "coldDurationMs": 1133.994,
+          "hitDurationMs": 65.908,
+          "hitLog": "results/logs/turbo-build-cold-and-hit.log",
+          "artifactCount": 5,
+          "artifactSha256": "c61742301f58b884ca59f8b87a15fbd2797e078880c14709ffbf24465c1fad9e",
+          "restoredAfterDistRemoval": true
+        },
+        "lint": {
+          "coldDurationMs": 457.516,
+          "hitDurationMs": 66.817,
+          "hitLog": "results/logs/turbo-lint-cold-and-hit.log"
+        },
+        "fmt": {
+          "coldDurationMs": 602.744,
+          "hitDurationMs": 61.804,
+          "hitLog": "results/logs/turbo-fmt-cold-and-hit.log"
+        },
+        "test": {
+          "coldDurationMs": 599.616,
+          "hitDurationMs": 60.868,
+          "hitLog": "results/logs/turbo-test-cold-and-hit.log"
+        }
+      },
+      "viteTask": {
+        "build": {
+          "coldDurationMs": 551.41,
+          "hitDurationMs": 107.086,
+          "hitLog": "results/logs/viteTask-build-cold-and-hit.log",
+          "artifactCount": 5,
+          "artifactSha256": "c61742301f58b884ca59f8b87a15fbd2797e078880c14709ffbf24465c1fad9e",
+          "restoredAfterDistRemoval": true
+        },
+        "lint": {
+          "coldDurationMs": 251.364,
+          "hitDurationMs": 107.404,
+          "hitLog": "results/logs/viteTask-lint-cold-and-hit.log"
+        },
+        "fmt": {
+          "coldDurationMs": 243.399,
+          "hitDurationMs": 108.977,
+          "hitLog": "results/logs/viteTask-fmt-cold-and-hit.log"
+        },
+        "test": {
+          "coldDurationMs": 460.894,
+          "hitDurationMs": 109.616,
+          "hitLog": "results/logs/viteTask-test-cold-and-hit.log"
+        }
+      }
+    }
+  },
+  "workloads": {
+    "lint": {
+      "samples": {
+        "turbo": [
+          {
+            "durationMs": 61.394,
+            "orderInPair": 1,
+            "pair": 1
+          },
+          {
+            "durationMs": 62.356,
+            "orderInPair": 2,
+            "pair": 2
+          },
+          {
+            "durationMs": 64.872,
+            "orderInPair": 1,
+            "pair": 3
+          },
+          {
+            "durationMs": 63.103,
+            "orderInPair": 2,
+            "pair": 4
+          },
+          {
+            "durationMs": 62.182,
+            "orderInPair": 1,
+            "pair": 5
+          },
+          {
+            "durationMs": 61.255,
+            "orderInPair": 2,
+            "pair": 6
+          },
+          {
+            "durationMs": 61.703,
+            "orderInPair": 1,
+            "pair": 7
+          },
+          {
+            "durationMs": 63.217,
+            "orderInPair": 2,
+            "pair": 8
+          },
+          {
+            "durationMs": 70.435,
+            "orderInPair": 1,
+            "pair": 9
+          },
+          {
+            "durationMs": 61.278,
+            "orderInPair": 2,
+            "pair": 10
+          },
+          {
+            "durationMs": 59.581,
+            "orderInPair": 1,
+            "pair": 11
+          },
+          {
+            "durationMs": 60.659,
+            "orderInPair": 2,
+            "pair": 12
+          },
+          {
+            "durationMs": 59.849,
+            "orderInPair": 1,
+            "pair": 13
+          },
+          {
+            "durationMs": 60.737,
+            "orderInPair": 2,
+            "pair": 14
+          },
+          {
+            "durationMs": 60.765,
+            "orderInPair": 1,
+            "pair": 15
+          },
+          {
+            "durationMs": 60.853,
+            "orderInPair": 2,
+            "pair": 16
+          },
+          {
+            "durationMs": 59.481,
+            "orderInPair": 1,
+            "pair": 17
+          },
+          {
+            "durationMs": 63.601,
+            "orderInPair": 2,
+            "pair": 18
+          },
+          {
+            "durationMs": 71.626,
+            "orderInPair": 1,
+            "pair": 19
+          },
+          {
+            "durationMs": 68.88,
+            "orderInPair": 2,
+            "pair": 20
+          },
+          {
+            "durationMs": 59.878,
+            "orderInPair": 1,
+            "pair": 21
+          },
+          {
+            "durationMs": 65.795,
+            "orderInPair": 2,
+            "pair": 22
+          },
+          {
+            "durationMs": 62.516,
+            "orderInPair": 1,
+            "pair": 23
+          },
+          {
+            "durationMs": 60.61,
+            "orderInPair": 2,
+            "pair": 24
+          },
+          {
+            "durationMs": 59.301,
+            "orderInPair": 1,
+            "pair": 25
+          },
+          {
+            "durationMs": 69.278,
+            "orderInPair": 2,
+            "pair": 26
+          },
+          {
+            "durationMs": 61.953,
+            "orderInPair": 1,
+            "pair": 27
+          },
+          {
+            "durationMs": 59.717,
+            "orderInPair": 2,
+            "pair": 28
+          },
+          {
+            "durationMs": 62.56,
+            "orderInPair": 1,
+            "pair": 29
+          },
+          {
+            "durationMs": 60.429,
+            "orderInPair": 2,
+            "pair": 30
+          }
+        ],
+        "viteTask": [
+          {
+            "durationMs": 109.102,
+            "orderInPair": 2,
+            "pair": 1
+          },
+          {
+            "durationMs": 112.419,
+            "orderInPair": 1,
+            "pair": 2
+          },
+          {
+            "durationMs": 112.602,
+            "orderInPair": 2,
+            "pair": 3
+          },
+          {
+            "durationMs": 110.918,
+            "orderInPair": 1,
+            "pair": 4
+          },
+          {
+            "durationMs": 110.225,
+            "orderInPair": 2,
+            "pair": 5
+          },
+          {
+            "durationMs": 108.855,
+            "orderInPair": 1,
+            "pair": 6
+          },
+          {
+            "durationMs": 107.873,
+            "orderInPair": 2,
+            "pair": 7
+          },
+          {
+            "durationMs": 111.535,
+            "orderInPair": 1,
+            "pair": 8
+          },
+          {
+            "durationMs": 112.942,
+            "orderInPair": 2,
+            "pair": 9
+          },
+          {
+            "durationMs": 108.185,
+            "orderInPair": 1,
+            "pair": 10
+          },
+          {
+            "durationMs": 105.915,
+            "orderInPair": 2,
+            "pair": 11
+          },
+          {
+            "durationMs": 107.034,
+            "orderInPair": 1,
+            "pair": 12
+          },
+          {
+            "durationMs": 105.881,
+            "orderInPair": 2,
+            "pair": 13
+          },
+          {
+            "durationMs": 105.188,
+            "orderInPair": 1,
+            "pair": 14
+          },
+          {
+            "durationMs": 105.576,
+            "orderInPair": 2,
+            "pair": 15
+          },
+          {
+            "durationMs": 107.746,
+            "orderInPair": 1,
+            "pair": 16
+          },
+          {
+            "durationMs": 106.019,
+            "orderInPair": 2,
+            "pair": 17
+          },
+          {
+            "durationMs": 107.474,
+            "orderInPair": 1,
+            "pair": 18
+          },
+          {
+            "durationMs": 109.065,
+            "orderInPair": 2,
+            "pair": 19
+          },
+          {
+            "durationMs": 108.649,
+            "orderInPair": 1,
+            "pair": 20
+          },
+          {
+            "durationMs": 110.083,
+            "orderInPair": 2,
+            "pair": 21
+          },
+          {
+            "durationMs": 108.267,
+            "orderInPair": 1,
+            "pair": 22
+          },
+          {
+            "durationMs": 107.633,
+            "orderInPair": 2,
+            "pair": 23
+          },
+          {
+            "durationMs": 108.201,
+            "orderInPair": 1,
+            "pair": 24
+          },
+          {
+            "durationMs": 105.843,
+            "orderInPair": 2,
+            "pair": 25
+          },
+          {
+            "durationMs": 107.026,
+            "orderInPair": 1,
+            "pair": 26
+          },
+          {
+            "durationMs": 107.874,
+            "orderInPair": 2,
+            "pair": 27
+          },
+          {
+            "durationMs": 106.645,
+            "orderInPair": 1,
+            "pair": 28
+          },
+          {
+            "durationMs": 107.907,
+            "orderInPair": 2,
+            "pair": 29
+          },
+          {
+            "durationMs": 106.738,
+            "orderInPair": 1,
+            "pair": 30
+          }
+        ]
+      },
+      "stats": {
+        "turbo": {
+          "meanMs": 62.662,
+          "medianMs": 61.549,
+          "minMs": 59.301,
+          "p95Ms": 70.435,
+          "stdevMs": 3.294
+        },
+        "viteTask": {
+          "meanMs": 108.314,
+          "medianMs": 107.891,
+          "minMs": 105.188,
+          "p95Ms": 112.602,
+          "stdevMs": 2.107
+        }
+      },
+      "speedRatioTurboMedianOverViteTaskMedian": 0.57
+    },
+    "fmt": {
+      "samples": {
+        "turbo": [
+          {
+            "durationMs": 59.176,
+            "orderInPair": 1,
+            "pair": 1
+          },
+          {
+            "durationMs": 64.226,
+            "orderInPair": 2,
+            "pair": 2
+          },
+          {
+            "durationMs": 63.069,
+            "orderInPair": 1,
+            "pair": 3
+          },
+          {
+            "durationMs": 65.614,
+            "orderInPair": 2,
+            "pair": 4
+          },
+          {
+            "durationMs": 65.445,
+            "orderInPair": 1,
+            "pair": 5
+          },
+          {
+            "durationMs": 64.281,
+            "orderInPair": 2,
+            "pair": 6
+          },
+          {
+            "durationMs": 63.042,
+            "orderInPair": 1,
+            "pair": 7
+          },
+          {
+            "durationMs": 60.249,
+            "orderInPair": 2,
+            "pair": 8
+          },
+          {
+            "durationMs": 59.76,
+            "orderInPair": 1,
+            "pair": 9
+          },
+          {
+            "durationMs": 60.844,
+            "orderInPair": 2,
+            "pair": 10
+          },
+          {
+            "durationMs": 61.324,
+            "orderInPair": 1,
+            "pair": 11
+          },
+          {
+            "durationMs": 59.874,
+            "orderInPair": 2,
+            "pair": 12
+          },
+          {
+            "durationMs": 59.195,
+            "orderInPair": 1,
+            "pair": 13
+          },
+          {
+            "durationMs": 60.907,
+            "orderInPair": 2,
+            "pair": 14
+          },
+          {
+            "durationMs": 60.069,
+            "orderInPair": 1,
+            "pair": 15
+          },
+          {
+            "durationMs": 62.826,
+            "orderInPair": 2,
+            "pair": 16
+          },
+          {
+            "durationMs": 64.671,
+            "orderInPair": 1,
+            "pair": 17
+          },
+          {
+            "durationMs": 60.178,
+            "orderInPair": 2,
+            "pair": 18
+          },
+          {
+            "durationMs": 59.222,
+            "orderInPair": 1,
+            "pair": 19
+          },
+          {
+            "durationMs": 60.478,
+            "orderInPair": 2,
+            "pair": 20
+          },
+          {
+            "durationMs": 61.399,
+            "orderInPair": 1,
+            "pair": 21
+          },
+          {
+            "durationMs": 59.001,
+            "orderInPair": 2,
+            "pair": 22
+          },
+          {
+            "durationMs": 59.367,
+            "orderInPair": 1,
+            "pair": 23
+          },
+          {
+            "durationMs": 60.409,
+            "orderInPair": 2,
+            "pair": 24
+          },
+          {
+            "durationMs": 59.067,
+            "orderInPair": 1,
+            "pair": 25
+          },
+          {
+            "durationMs": 60.697,
+            "orderInPair": 2,
+            "pair": 26
+          },
+          {
+            "durationMs": 58.47,
+            "orderInPair": 1,
+            "pair": 27
+          },
+          {
+            "durationMs": 59.409,
+            "orderInPair": 2,
+            "pair": 28
+          },
+          {
+            "durationMs": 58.668,
+            "orderInPair": 1,
+            "pair": 29
+          },
+          {
+            "durationMs": 61.962,
+            "orderInPair": 2,
+            "pair": 30
+          }
+        ],
+        "viteTask": [
+          {
+            "durationMs": 112.897,
+            "orderInPair": 2,
+            "pair": 1
+          },
+          {
+            "durationMs": 144.915,
+            "orderInPair": 1,
+            "pair": 2
+          },
+          {
+            "durationMs": 110.778,
+            "orderInPair": 2,
+            "pair": 3
+          },
+          {
+            "durationMs": 105.36,
+            "orderInPair": 1,
+            "pair": 4
+          },
+          {
+            "durationMs": 105.347,
+            "orderInPair": 2,
+            "pair": 5
+          },
+          {
+            "durationMs": 111.856,
+            "orderInPair": 1,
+            "pair": 6
+          },
+          {
+            "durationMs": 105.637,
+            "orderInPair": 2,
+            "pair": 7
+          },
+          {
+            "durationMs": 105.534,
+            "orderInPair": 1,
+            "pair": 8
+          },
+          {
+            "durationMs": 106.163,
+            "orderInPair": 2,
+            "pair": 9
+          },
+          {
+            "durationMs": 106.078,
+            "orderInPair": 1,
+            "pair": 10
+          },
+          {
+            "durationMs": 102.724,
+            "orderInPair": 2,
+            "pair": 11
+          },
+          {
+            "durationMs": 104.046,
+            "orderInPair": 1,
+            "pair": 12
+          },
+          {
+            "durationMs": 102.542,
+            "orderInPair": 2,
+            "pair": 13
+          },
+          {
+            "durationMs": 103.602,
+            "orderInPair": 1,
+            "pair": 14
+          },
+          {
+            "durationMs": 103.227,
+            "orderInPair": 2,
+            "pair": 15
+          },
+          {
+            "durationMs": 104.012,
+            "orderInPair": 1,
+            "pair": 16
+          },
+          {
+            "durationMs": 103.878,
+            "orderInPair": 2,
+            "pair": 17
+          },
+          {
+            "durationMs": 103.167,
+            "orderInPair": 1,
+            "pair": 18
+          },
+          {
+            "durationMs": 108.22,
+            "orderInPair": 2,
+            "pair": 19
+          },
+          {
+            "durationMs": 109.319,
+            "orderInPair": 1,
+            "pair": 20
+          },
+          {
+            "durationMs": 103.727,
+            "orderInPair": 2,
+            "pair": 21
+          },
+          {
+            "durationMs": 103.694,
+            "orderInPair": 1,
+            "pair": 22
+          },
+          {
+            "durationMs": 107.641,
+            "orderInPair": 2,
+            "pair": 23
+          },
+          {
+            "durationMs": 104.917,
+            "orderInPair": 1,
+            "pair": 24
+          },
+          {
+            "durationMs": 102.533,
+            "orderInPair": 2,
+            "pair": 25
+          },
+          {
+            "durationMs": 103.908,
+            "orderInPair": 1,
+            "pair": 26
+          },
+          {
+            "durationMs": 103.737,
+            "orderInPair": 2,
+            "pair": 27
+          },
+          {
+            "durationMs": 102.847,
+            "orderInPair": 1,
+            "pair": 28
+          },
+          {
+            "durationMs": 104.327,
+            "orderInPair": 2,
+            "pair": 29
+          },
+          {
+            "durationMs": 105.529,
+            "orderInPair": 1,
+            "pair": 30
+          }
+        ]
+      },
+      "stats": {
+        "turbo": {
+          "meanMs": 61.097,
+          "medianMs": 60.444,
+          "minMs": 58.47,
+          "p95Ms": 65.445,
+          "stdevMs": 2.07
+        },
+        "viteTask": {
+          "meanMs": 106.739,
+          "medianMs": 104.622,
+          "minMs": 102.533,
+          "p95Ms": 112.897,
+          "stdevMs": 7.583
+        }
+      },
+      "speedRatioTurboMedianOverViteTaskMedian": 0.578
+    },
+    "test": {
+      "samples": {
+        "turbo": [
+          {
+            "durationMs": 58.842,
+            "orderInPair": 1,
+            "pair": 1
+          },
+          {
+            "durationMs": 59.749,
+            "orderInPair": 2,
+            "pair": 2
+          },
+          {
+            "durationMs": 60.062,
+            "orderInPair": 1,
+            "pair": 3
+          },
+          {
+            "durationMs": 60.135,
+            "orderInPair": 2,
+            "pair": 4
+          },
+          {
+            "durationMs": 61.103,
+            "orderInPair": 1,
+            "pair": 5
+          },
+          {
+            "durationMs": 60.118,
+            "orderInPair": 2,
+            "pair": 6
+          },
+          {
+            "durationMs": 60.539,
+            "orderInPair": 1,
+            "pair": 7
+          },
+          {
+            "durationMs": 61.73,
+            "orderInPair": 2,
+            "pair": 8
+          },
+          {
+            "durationMs": 59.232,
+            "orderInPair": 1,
+            "pair": 9
+          },
+          {
+            "durationMs": 60.042,
+            "orderInPair": 2,
+            "pair": 10
+          },
+          {
+            "durationMs": 61.091,
+            "orderInPair": 1,
+            "pair": 11
+          },
+          {
+            "durationMs": 60.406,
+            "orderInPair": 2,
+            "pair": 12
+          },
+          {
+            "durationMs": 59.172,
+            "orderInPair": 1,
+            "pair": 13
+          },
+          {
+            "durationMs": 59.331,
+            "orderInPair": 2,
+            "pair": 14
+          },
+          {
+            "durationMs": 61.178,
+            "orderInPair": 1,
+            "pair": 15
+          },
+          {
+            "durationMs": 59.996,
+            "orderInPair": 2,
+            "pair": 16
+          },
+          {
+            "durationMs": 61.588,
+            "orderInPair": 1,
+            "pair": 17
+          },
+          {
+            "durationMs": 60.945,
+            "orderInPair": 2,
+            "pair": 18
+          },
+          {
+            "durationMs": 59.78,
+            "orderInPair": 1,
+            "pair": 19
+          },
+          {
+            "durationMs": 59.836,
+            "orderInPair": 2,
+            "pair": 20
+          },
+          {
+            "durationMs": 59.713,
+            "orderInPair": 1,
+            "pair": 21
+          },
+          {
+            "durationMs": 61.207,
+            "orderInPair": 2,
+            "pair": 22
+          },
+          {
+            "durationMs": 59.983,
+            "orderInPair": 1,
+            "pair": 23
+          },
+          {
+            "durationMs": 61.711,
+            "orderInPair": 2,
+            "pair": 24
+          },
+          {
+            "durationMs": 59.478,
+            "orderInPair": 1,
+            "pair": 25
+          },
+          {
+            "durationMs": 60.591,
+            "orderInPair": 2,
+            "pair": 26
+          },
+          {
+            "durationMs": 59.278,
+            "orderInPair": 1,
+            "pair": 27
+          },
+          {
+            "durationMs": 59.107,
+            "orderInPair": 2,
+            "pair": 28
+          },
+          {
+            "durationMs": 59.973,
+            "orderInPair": 1,
+            "pair": 29
+          },
+          {
+            "durationMs": 59.691,
+            "orderInPair": 2,
+            "pair": 30
+          }
+        ],
+        "viteTask": [
+          {
+            "durationMs": 104.105,
+            "orderInPair": 2,
+            "pair": 1
+          },
+          {
+            "durationMs": 102.997,
+            "orderInPair": 1,
+            "pair": 2
+          },
+          {
+            "durationMs": 104.775,
+            "orderInPair": 2,
+            "pair": 3
+          },
+          {
+            "durationMs": 103.31,
+            "orderInPair": 1,
+            "pair": 4
+          },
+          {
+            "durationMs": 103.256,
+            "orderInPair": 2,
+            "pair": 5
+          },
+          {
+            "durationMs": 103.104,
+            "orderInPair": 1,
+            "pair": 6
+          },
+          {
+            "durationMs": 103.65,
+            "orderInPair": 2,
+            "pair": 7
+          },
+          {
+            "durationMs": 102.576,
+            "orderInPair": 1,
+            "pair": 8
+          },
+          {
+            "durationMs": 103.968,
+            "orderInPair": 2,
+            "pair": 9
+          },
+          {
+            "durationMs": 101.877,
+            "orderInPair": 1,
+            "pair": 10
+          },
+          {
+            "durationMs": 103.082,
+            "orderInPair": 2,
+            "pair": 11
+          },
+          {
+            "durationMs": 104.734,
+            "orderInPair": 1,
+            "pair": 12
+          },
+          {
+            "durationMs": 103.179,
+            "orderInPair": 2,
+            "pair": 13
+          },
+          {
+            "durationMs": 104.973,
+            "orderInPair": 1,
+            "pair": 14
+          },
+          {
+            "durationMs": 122.194,
+            "orderInPair": 2,
+            "pair": 15
+          },
+          {
+            "durationMs": 109.471,
+            "orderInPair": 1,
+            "pair": 16
+          },
+          {
+            "durationMs": 109.959,
+            "orderInPair": 2,
+            "pair": 17
+          },
+          {
+            "durationMs": 110.663,
+            "orderInPair": 1,
+            "pair": 18
+          },
+          {
+            "durationMs": 104.025,
+            "orderInPair": 2,
+            "pair": 19
+          },
+          {
+            "durationMs": 104.1,
+            "orderInPair": 1,
+            "pair": 20
+          },
+          {
+            "durationMs": 103.583,
+            "orderInPair": 2,
+            "pair": 21
+          },
+          {
+            "durationMs": 106.545,
+            "orderInPair": 1,
+            "pair": 22
+          },
+          {
+            "durationMs": 102.43,
+            "orderInPair": 2,
+            "pair": 23
+          },
+          {
+            "durationMs": 105.385,
+            "orderInPair": 1,
+            "pair": 24
+          },
+          {
+            "durationMs": 105.851,
+            "orderInPair": 2,
+            "pair": 25
+          },
+          {
+            "durationMs": 105.78,
+            "orderInPair": 1,
+            "pair": 26
+          },
+          {
+            "durationMs": 101.73,
+            "orderInPair": 2,
+            "pair": 27
+          },
+          {
+            "durationMs": 104.713,
+            "orderInPair": 1,
+            "pair": 28
+          },
+          {
+            "durationMs": 104.134,
+            "orderInPair": 2,
+            "pair": 29
+          },
+          {
+            "durationMs": 103.449,
+            "orderInPair": 1,
+            "pair": 30
+          }
+        ]
+      },
+      "stats": {
+        "turbo": {
+          "meanMs": 60.187,
+          "medianMs": 60.019,
+          "minMs": 58.842,
+          "p95Ms": 61.711,
+          "stdevMs": 0.803
+        },
+        "viteTask": {
+          "meanMs": 105.12,
+          "medianMs": 104.063,
+          "minMs": 101.73,
+          "p95Ms": 110.663,
+          "stdevMs": 3.83
+        }
+      },
+      "speedRatioTurboMedianOverViteTaskMedian": 0.577
+    },
+    "build": {
+      "samples": {
+        "turbo": [
+          {
+            "durationMs": 60.545,
+            "orderInPair": 1,
+            "pair": 1
+          },
+          {
+            "durationMs": 60.848,
+            "orderInPair": 2,
+            "pair": 2
+          },
+          {
+            "durationMs": 60.423,
+            "orderInPair": 1,
+            "pair": 3
+          },
+          {
+            "durationMs": 60.713,
+            "orderInPair": 2,
+            "pair": 4
+          },
+          {
+            "durationMs": 59.806,
+            "orderInPair": 1,
+            "pair": 5
+          },
+          {
+            "durationMs": 61.847,
+            "orderInPair": 2,
+            "pair": 6
+          },
+          {
+            "durationMs": 61.189,
+            "orderInPair": 1,
+            "pair": 7
+          },
+          {
+            "durationMs": 61.395,
+            "orderInPair": 2,
+            "pair": 8
+          },
+          {
+            "durationMs": 60.184,
+            "orderInPair": 1,
+            "pair": 9
+          },
+          {
+            "durationMs": 62.657,
+            "orderInPair": 2,
+            "pair": 10
+          },
+          {
+            "durationMs": 59.193,
+            "orderInPair": 1,
+            "pair": 11
+          },
+          {
+            "durationMs": 75.298,
+            "orderInPair": 2,
+            "pair": 12
+          },
+          {
+            "durationMs": 60.678,
+            "orderInPair": 1,
+            "pair": 13
+          },
+          {
+            "durationMs": 61.23,
+            "orderInPair": 2,
+            "pair": 14
+          },
+          {
+            "durationMs": 60.52,
+            "orderInPair": 1,
+            "pair": 15
+          },
+          {
+            "durationMs": 61.602,
+            "orderInPair": 2,
+            "pair": 16
+          },
+          {
+            "durationMs": 59.041,
+            "orderInPair": 1,
+            "pair": 17
+          },
+          {
+            "durationMs": 68.898,
+            "orderInPair": 2,
+            "pair": 18
+          },
+          {
+            "durationMs": 60.758,
+            "orderInPair": 1,
+            "pair": 19
+          },
+          {
+            "durationMs": 61.226,
+            "orderInPair": 2,
+            "pair": 20
+          },
+          {
+            "durationMs": 61.133,
+            "orderInPair": 1,
+            "pair": 21
+          },
+          {
+            "durationMs": 62.474,
+            "orderInPair": 2,
+            "pair": 22
+          },
+          {
+            "durationMs": 59.795,
+            "orderInPair": 1,
+            "pair": 23
+          },
+          {
+            "durationMs": 61.978,
+            "orderInPair": 2,
+            "pair": 24
+          },
+          {
+            "durationMs": 60.139,
+            "orderInPair": 1,
+            "pair": 25
+          },
+          {
+            "durationMs": 63.832,
+            "orderInPair": 2,
+            "pair": 26
+          },
+          {
+            "durationMs": 58.62,
+            "orderInPair": 1,
+            "pair": 27
+          },
+          {
+            "durationMs": 61.257,
+            "orderInPair": 2,
+            "pair": 28
+          },
+          {
+            "durationMs": 60.491,
+            "orderInPair": 1,
+            "pair": 29
+          },
+          {
+            "durationMs": 62.889,
+            "orderInPair": 2,
+            "pair": 30
+          }
+        ],
+        "viteTask": [
+          {
+            "durationMs": 105.369,
+            "orderInPair": 2,
+            "pair": 1
+          },
+          {
+            "durationMs": 103.536,
+            "orderInPair": 1,
+            "pair": 2
+          },
+          {
+            "durationMs": 104.335,
+            "orderInPair": 2,
+            "pair": 3
+          },
+          {
+            "durationMs": 104.784,
+            "orderInPair": 1,
+            "pair": 4
+          },
+          {
+            "durationMs": 110.679,
+            "orderInPair": 2,
+            "pair": 5
+          },
+          {
+            "durationMs": 107.69,
+            "orderInPair": 1,
+            "pair": 6
+          },
+          {
+            "durationMs": 107.625,
+            "orderInPair": 2,
+            "pair": 7
+          },
+          {
+            "durationMs": 103.593,
+            "orderInPair": 1,
+            "pair": 8
+          },
+          {
+            "durationMs": 106.112,
+            "orderInPair": 2,
+            "pair": 9
+          },
+          {
+            "durationMs": 104.811,
+            "orderInPair": 1,
+            "pair": 10
+          },
+          {
+            "durationMs": 104.733,
+            "orderInPair": 2,
+            "pair": 11
+          },
+          {
+            "durationMs": 109.766,
+            "orderInPair": 1,
+            "pair": 12
+          },
+          {
+            "durationMs": 109.364,
+            "orderInPair": 2,
+            "pair": 13
+          },
+          {
+            "durationMs": 102.99,
+            "orderInPair": 1,
+            "pair": 14
+          },
+          {
+            "durationMs": 113.204,
+            "orderInPair": 2,
+            "pair": 15
+          },
+          {
+            "durationMs": 110.141,
+            "orderInPair": 1,
+            "pair": 16
+          },
+          {
+            "durationMs": 106.436,
+            "orderInPair": 2,
+            "pair": 17
+          },
+          {
+            "durationMs": 104.57,
+            "orderInPair": 1,
+            "pair": 18
+          },
+          {
+            "durationMs": 106.04,
+            "orderInPair": 2,
+            "pair": 19
+          },
+          {
+            "durationMs": 105.32,
+            "orderInPair": 1,
+            "pair": 20
+          },
+          {
+            "durationMs": 104.474,
+            "orderInPair": 2,
+            "pair": 21
+          },
+          {
+            "durationMs": 105.654,
+            "orderInPair": 1,
+            "pair": 22
+          },
+          {
+            "durationMs": 103.894,
+            "orderInPair": 2,
+            "pair": 23
+          },
+          {
+            "durationMs": 105.205,
+            "orderInPair": 1,
+            "pair": 24
+          },
+          {
+            "durationMs": 102.315,
+            "orderInPair": 2,
+            "pair": 25
+          },
+          {
+            "durationMs": 104.592,
+            "orderInPair": 1,
+            "pair": 26
+          },
+          {
+            "durationMs": 104.058,
+            "orderInPair": 2,
+            "pair": 27
+          },
+          {
+            "durationMs": 105.348,
+            "orderInPair": 1,
+            "pair": 28
+          },
+          {
+            "durationMs": 105.994,
+            "orderInPair": 2,
+            "pair": 29
+          },
+          {
+            "durationMs": 103.283,
+            "orderInPair": 1,
+            "pair": 30
+          }
+        ]
+      },
+      "stats": {
+        "turbo": {
+          "meanMs": 61.689,
+          "medianMs": 60.99,
+          "minMs": 58.62,
+          "p95Ms": 68.898,
+          "stdevMs": 3.108
+        },
+        "viteTask": {
+          "meanMs": 105.864,
+          "medianMs": 105.262,
+          "minMs": 102.315,
+          "p95Ms": 110.679,
+          "stdevMs": 2.499
+        }
+      },
+      "speedRatioTurboMedianOverViteTaskMedian": 0.579
+    },
+    "suite": {
+      "samples": {
+        "turbo": [
+          {
+            "durationMs": 257.322,
+            "orderInPair": 1,
+            "pair": 1
+          },
+          {
+            "durationMs": 240.843,
+            "orderInPair": 2,
+            "pair": 2
+          },
+          {
+            "durationMs": 240.304,
+            "orderInPair": 1,
+            "pair": 3
+          },
+          {
+            "durationMs": 239.269,
+            "orderInPair": 2,
+            "pair": 4
+          },
+          {
+            "durationMs": 238.242,
+            "orderInPair": 1,
+            "pair": 5
+          },
+          {
+            "durationMs": 239.425,
+            "orderInPair": 2,
+            "pair": 6
+          },
+          {
+            "durationMs": 238.457,
+            "orderInPair": 1,
+            "pair": 7
+          },
+          {
+            "durationMs": 243.128,
+            "orderInPair": 2,
+            "pair": 8
+          },
+          {
+            "durationMs": 240.119,
+            "orderInPair": 1,
+            "pair": 9
+          },
+          {
+            "durationMs": 242.192,
+            "orderInPair": 2,
+            "pair": 10
+          },
+          {
+            "durationMs": 237.443,
+            "orderInPair": 1,
+            "pair": 11
+          },
+          {
+            "durationMs": 237.52,
+            "orderInPair": 2,
+            "pair": 12
+          },
+          {
+            "durationMs": 239.682,
+            "orderInPair": 1,
+            "pair": 13
+          },
+          {
+            "durationMs": 240.297,
+            "orderInPair": 2,
+            "pair": 14
+          },
+          {
+            "durationMs": 252.268,
+            "orderInPair": 1,
+            "pair": 15
+          },
+          {
+            "durationMs": 241.883,
+            "orderInPair": 2,
+            "pair": 16
+          },
+          {
+            "durationMs": 240.848,
+            "orderInPair": 1,
+            "pair": 17
+          },
+          {
+            "durationMs": 241.566,
+            "orderInPair": 2,
+            "pair": 18
+          },
+          {
+            "durationMs": 239.365,
+            "orderInPair": 1,
+            "pair": 19
+          },
+          {
+            "durationMs": 239.961,
+            "orderInPair": 2,
+            "pair": 20
+          },
+          {
+            "durationMs": 240.815,
+            "orderInPair": 1,
+            "pair": 21
+          },
+          {
+            "durationMs": 242.946,
+            "orderInPair": 2,
+            "pair": 22
+          },
+          {
+            "durationMs": 246.264,
+            "orderInPair": 1,
+            "pair": 23
+          },
+          {
+            "durationMs": 243.977,
+            "orderInPair": 2,
+            "pair": 24
+          },
+          {
+            "durationMs": 244.16,
+            "orderInPair": 1,
+            "pair": 25
+          },
+          {
+            "durationMs": 240.871,
+            "orderInPair": 2,
+            "pair": 26
+          },
+          {
+            "durationMs": 239.047,
+            "orderInPair": 1,
+            "pair": 27
+          },
+          {
+            "durationMs": 238.942,
+            "orderInPair": 2,
+            "pair": 28
+          },
+          {
+            "durationMs": 237.662,
+            "orderInPair": 1,
+            "pair": 29
+          },
+          {
+            "durationMs": 269.152,
+            "orderInPair": 2,
+            "pair": 30
+          }
+        ],
+        "viteTask": [
+          {
+            "durationMs": 424.472,
+            "orderInPair": 2,
+            "pair": 1
+          },
+          {
+            "durationMs": 435.513,
+            "orderInPair": 1,
+            "pair": 2
+          },
+          {
+            "durationMs": 420.775,
+            "orderInPair": 2,
+            "pair": 3
+          },
+          {
+            "durationMs": 417.63,
+            "orderInPair": 1,
+            "pair": 4
+          },
+          {
+            "durationMs": 426.045,
+            "orderInPair": 2,
+            "pair": 5
+          },
+          {
+            "durationMs": 426.373,
+            "orderInPair": 1,
+            "pair": 6
+          },
+          {
+            "durationMs": 418.622,
+            "orderInPair": 2,
+            "pair": 7
+          },
+          {
+            "durationMs": 433.158,
+            "orderInPair": 1,
+            "pair": 8
+          },
+          {
+            "durationMs": 415.749,
+            "orderInPair": 2,
+            "pair": 9
+          },
+          {
+            "durationMs": 421.628,
+            "orderInPair": 1,
+            "pair": 10
+          },
+          {
+            "durationMs": 421.235,
+            "orderInPair": 2,
+            "pair": 11
+          },
+          {
+            "durationMs": 425.825,
+            "orderInPair": 1,
+            "pair": 12
+          },
+          {
+            "durationMs": 416.124,
+            "orderInPair": 2,
+            "pair": 13
+          },
+          {
+            "durationMs": 423.358,
+            "orderInPair": 1,
+            "pair": 14
+          },
+          {
+            "durationMs": 428.695,
+            "orderInPair": 2,
+            "pair": 15
+          },
+          {
+            "durationMs": 418.362,
+            "orderInPair": 1,
+            "pair": 16
+          },
+          {
+            "durationMs": 428.583,
+            "orderInPair": 2,
+            "pair": 17
+          },
+          {
+            "durationMs": 418.837,
+            "orderInPair": 1,
+            "pair": 18
+          },
+          {
+            "durationMs": 420.771,
+            "orderInPair": 2,
+            "pair": 19
+          },
+          {
+            "durationMs": 422.351,
+            "orderInPair": 1,
+            "pair": 20
+          },
+          {
+            "durationMs": 423.052,
+            "orderInPair": 2,
+            "pair": 21
+          },
+          {
+            "durationMs": 421.888,
+            "orderInPair": 1,
+            "pair": 22
+          },
+          {
+            "durationMs": 426.653,
+            "orderInPair": 2,
+            "pair": 23
+          },
+          {
+            "durationMs": 420.668,
+            "orderInPair": 1,
+            "pair": 24
+          },
+          {
+            "durationMs": 418.068,
+            "orderInPair": 2,
+            "pair": 25
+          },
+          {
+            "durationMs": 419.962,
+            "orderInPair": 1,
+            "pair": 26
+          },
+          {
+            "durationMs": 422.854,
+            "orderInPair": 2,
+            "pair": 27
+          },
+          {
+            "durationMs": 415.199,
+            "orderInPair": 1,
+            "pair": 28
+          },
+          {
+            "durationMs": 425.614,
+            "orderInPair": 2,
+            "pair": 29
+          },
+          {
+            "durationMs": 420.376,
+            "orderInPair": 1,
+            "pair": 30
+          }
+        ]
+      },
+      "stats": {
+        "turbo": {
+          "meanMs": 242.466,
+          "medianMs": 240.56,
+          "minMs": 237.443,
+          "p95Ms": 257.322,
+          "stdevMs": 6.454
+        },
+        "viteTask": {
+          "meanMs": 422.615,
+          "medianMs": 421.758,
+          "minMs": 415.199,
+          "p95Ms": 433.158,
+          "stdevMs": 4.761
+        }
+      },
+      "speedRatioTurboMedianOverViteTaskMedian": 0.57
+    }
+  }
+}

@@ -1,0 +1,59 @@
+===== cold (602.744 ms) =====
+
+   • Packages in scope: @benchmark/core, @benchmark/ui, @benchmark/web
+   • Running fmt in 3 packages
+   • Remote caching disabled
+
+@benchmark/core:fmt: cache miss, executing b63c470bc91db128
+@benchmark/ui:fmt: cache miss, executing 8d2140ded13d7447
+@benchmark/web:fmt: cache miss, executing a08a61abf818a23e
+@benchmark/ui:fmt: $ vp fmt . --check
+@benchmark/core:fmt: $ vp fmt . --check
+@benchmark/web:fmt: $ vp fmt . --check
+@benchmark/core:fmt: Checking formatting...
+@benchmark/core:fmt: 
+@benchmark/web:fmt: Checking formatting...
+@benchmark/web:fmt: 
+@benchmark/core:fmt: All matched files use the correct format.
+@benchmark/core:fmt: Finished in 98ms on 10 files using 10 threads.
+@benchmark/ui:fmt: Checking formatting...
+@benchmark/ui:fmt: 
+@benchmark/web:fmt: All matched files use the correct format.
+@benchmark/web:fmt: Finished in 101ms on 7 files using 10 threads.
+@benchmark/ui:fmt: All matched files use the correct format.
+@benchmark/ui:fmt: Finished in 101ms on 10 files using 10 threads.
+
+ Tasks:    3 successful, 3 total
+Cached:    0 cached, 3 total
+  Time:    548ms 
+
+
+===== immediate hit (61.804 ms) =====
+
+   • Packages in scope: @benchmark/core, @benchmark/ui, @benchmark/web
+   • Running fmt in 3 packages
+   • Remote caching disabled
+
+@benchmark/core:fmt: cache hit, replaying logs b63c470bc91db128
+@benchmark/ui:fmt: cache hit, replaying logs 8d2140ded13d7447
+@benchmark/ui:fmt: $ vp fmt . --check
+@benchmark/ui:fmt: Checking formatting...
+@benchmark/ui:fmt: 
+@benchmark/ui:fmt: All matched files use the correct format.
+@benchmark/ui:fmt: Finished in 101ms on 10 files using 10 threads.
+@benchmark/core:fmt: $ vp fmt . --check
+@benchmark/core:fmt: Checking formatting...
+@benchmark/core:fmt: 
+@benchmark/core:fmt: All matched files use the correct format.
+@benchmark/core:fmt: Finished in 98ms on 10 files using 10 threads.
+@benchmark/web:fmt: cache hit, replaying logs a08a61abf818a23e
+@benchmark/web:fmt: $ vp fmt . --check
+@benchmark/web:fmt: Checking formatting...
+@benchmark/web:fmt: 
+@benchmark/web:fmt: All matched files use the correct format.
+@benchmark/web:fmt: Finished in 101ms on 7 files using 10 threads.
+
+ Tasks:    3 successful, 3 total
+Cached:    3 cached, 3 total
+  Time:    7ms >>> FULL TURBO
+

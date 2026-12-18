@@ -1,0 +1,15 @@
+{
+  "name": "@benchmark/web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "vp lint .",
+    "fmt": "vp fmt . --check",
+    "test": "vp test",
+    "build": "vp build"
+  },
+  "dependencies": {
+    "@benchmark/ui": "workspace:*"
+  }
+}

@@ -1,0 +1,43 @@
+===== cold (243.399 ms) =====
+~/apps/web$ vp fmt . --check
+~/packages/ui$ vp fmt . --check
+~/packages/core$ vp fmt . --check
+Checking formatting...
+
+Checking formatting...
+
+All matched files use the correct format.
+Finished in 77ms on 7 files using 10 threads.
+All matched files use the correct format.
+Finished in 77ms on 10 files using 10 threads.
+Checking formatting...
+
+
+
+All matched files use the correct format.
+Finished in 79ms on 10 files using 10 threads.
+
+---
+vp run: 0/3 cache hit (0%), 3/3 successful. (Run `vp run --last-details` for full details)
+
+===== immediate hit (108.977 ms) =====
+~/apps/web$ vp fmt . --check ◉ cache hit, replaying
+Checking formatting...
+
+All matched files use the correct format.
+Finished in 77ms on 7 files using 10 threads.
+
+~/packages/ui$ vp fmt . --check ◉ cache hit, replaying
+Checking formatting...
+
+All matched files use the correct format.
+Finished in 77ms on 10 files using 10 threads.
+
+~/packages/core$ vp fmt . --check ◉ cache hit, replaying
+Checking formatting...
+
+All matched files use the correct format.
+Finished in 79ms on 10 files using 10 threads.
+
+---
+vp run: 3/3 cache hit (100%), 3/3 successful, 430ms saved. (Run `vp run --last-details` for full details)

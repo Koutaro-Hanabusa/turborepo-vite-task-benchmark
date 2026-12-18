@@ -1,0 +1,8 @@
+node_modules/
+.direnv/
+.cache/
+.turbo/
+dist/
+coverage/
+result
+result-*

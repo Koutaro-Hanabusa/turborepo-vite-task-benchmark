@@ -1,0 +1,47 @@
+===== cold (457.516 ms) =====
+
+   • Packages in scope: @benchmark/core, @benchmark/ui, @benchmark/web
+   • Running lint in 3 packages
+   • Remote caching disabled
+
+@benchmark/core:lint: cache miss, executing 81d8d687668b151b
+@benchmark/ui:lint: cache miss, executing 6d4d0b7c74e6478b
+@benchmark/web:lint: cache miss, executing fc0ad78b401b4129
+@benchmark/core:lint: $ vp lint .
+@benchmark/ui:lint: $ vp lint .
+@benchmark/web:lint: $ vp lint .
+@benchmark/ui:lint: Found 0 warnings and 0 errors.
+@benchmark/ui:lint: Finished in 92ms on 9 files with 96 rules using 10 threads.
+@benchmark/web:lint: Found 0 warnings and 0 errors.
+@benchmark/web:lint: Finished in 95ms on 4 files with 96 rules using 10 threads.
+@benchmark/core:lint: Found 0 warnings and 0 errors.
+@benchmark/core:lint: Finished in 102ms on 9 files with 96 rules using 10 threads.
+
+ Tasks:    3 successful, 3 total
+Cached:    0 cached, 3 total
+  Time:    400ms 
+
+
+===== immediate hit (66.817 ms) =====
+
+   • Packages in scope: @benchmark/core, @benchmark/ui, @benchmark/web
+   • Running lint in 3 packages
+   • Remote caching disabled
+
+@benchmark/ui:lint: cache hit, replaying logs 6d4d0b7c74e6478b
+@benchmark/core:lint: cache hit, replaying logs 81d8d687668b151b
+@benchmark/ui:lint: $ vp lint .
+@benchmark/ui:lint: Found 0 warnings and 0 errors.
+@benchmark/ui:lint: Finished in 92ms on 9 files with 96 rules using 10 threads.
+@benchmark/core:lint: $ vp lint .
+@benchmark/core:lint: Found 0 warnings and 0 errors.
+@benchmark/core:lint: Finished in 102ms on 9 files with 96 rules using 10 threads.
+@benchmark/web:lint: cache hit, replaying logs fc0ad78b401b4129
+@benchmark/web:lint: $ vp lint .
+@benchmark/web:lint: Found 0 warnings and 0 errors.
+@benchmark/web:lint: Finished in 95ms on 4 files with 96 rules using 10 threads.
+
+ Tasks:    3 successful, 3 total
+Cached:    3 cached, 3 total
+  Time:    7ms >>> FULL TURBO
+
