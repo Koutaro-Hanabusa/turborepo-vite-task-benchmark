@@ -4,17 +4,22 @@ This repository compares `turbo@2.11.5` and the Vite Task runner in `vite-plus@1
 
 ## Latest result
 
-Measured on 2026-12-18 on arm64 macOS 27.0.1 with Node v24.20.0. On a local cache hit, Vite Task took about 1.7x as long as Turbo for every task:
+Measured on 2026-12-18 on Apple M4, macOS 27.0.1, Node v24.20.0, with hyperfine 2.0.0 (2 warmups, 10 runs) by [`scripts/hyperfine.sh`](./scripts/hyperfine.sh). Time is the median with min–max; memory is the median of the peak RSS. On a local cache hit, Vite Task took 1.5–1.6x as long as Turbo for every task:
 
-| Workload | Turbo median (ms) | Vite Task median (ms) | Turbo/Vite |
-| --- | ---: | ---: | ---: |
-| lint | 61.5 | 107.9 | 0.570x |
-| fmt | 60.4 | 104.6 | 0.578x |
-| test | 60.0 | 104.1 | 0.577x |
-| build | 61.0 | 105.3 | 0.579x |
-| suite | 240.6 | 421.8 | 0.570x |
+| Task | Runner | Time | Min–max | Memory |
+| --- | --- | ---: | ---: | ---: |
+| lint | Turbo | 61 ms | 59–72 ms | 42 MiB |
+| | Vite Task | 100 ms | 92–113 ms | 68 MiB |
+| fmt | Turbo | 63 ms | 60–69 ms | 42 MiB |
+| | Vite Task | 94 ms | 93–110 ms | 68 MiB |
+| test | Turbo | 65 ms | 61–74 ms | 42 MiB |
+| | Vite Task | 100 ms | 95–111 ms | 69 MiB |
+| build | Turbo | 64 ms | 60–100 ms | 42 MiB |
+| | Vite Task | 97 ms | 94–108 ms | 68 MiB |
 
-See [`results/benchmark.md`](./results/benchmark.md) for p95, min, mean, and stdev, and [`results/benchmark.json`](./results/benchmark.json) for the raw samples. Only local cache hits are measured; cold runs, remote caching, and CI are not.
+The raw measurements are in [`results/hyperfine/`](./results/hyperfine). Both runners are started from `node_modules/.bin`, so both include Node startup; Vite Task runs on Node and has no standalone binary. The script checks afterwards that every task is a full 3/3 cache hit.
+
+The longer protocol in `scripts/benchmark.mjs` (3 warmups, 30 runs, alternating order) gives the same picture; see [`results/benchmark.md`](./results/benchmark.md). Only local cache hits are measured; cold runs, remote caching, and CI are not.
 
 ## Reproduce
 
@@ -38,12 +43,10 @@ pnpm benchmark
 
 The benchmark calls only `./node_modules/.bin/turbo` and `./node_modules/.bin/vp`, so globally installed runners are never used. It disables Turbo telemetry and the Vite+ network upgrade check so runner timing does not include background network latency. Defaults are three warmups and 30 measured samples per runner/workload. The sample count can be shortened for a smoke run with `pnpm benchmark -- --warmups N --runs N`; `--runs` must be even. A smoke run also replaces files under `results/`, so do not commit its output as the canonical 3/30 result.
 
-`scripts/benchmark.mjs` is the canonical benchmark because it prepares and verifies both caches, alternates runner order, checks every timed invocation for 3/3 hits, and validates restored build artifacts. `hyperfine` is included only for supplementary spot checks of individual commands; its output is not a replacement for the canonical result files. For example, after warming both build caches:
+`scripts/benchmark.mjs` prepares and verifies both caches, alternates runner order, checks every timed invocation for 3/3 hits, and validates restored build artifacts. The numbers in the blog post come from hyperfine instead, to match how the other posts measure. Run it after `pnpm benchmark` has warmed both caches; it fetches hyperfine 2.0.0 with `nix run nixpkgs#hyperfine`:
 
 ```sh
-pnpm turbo:build
-pnpm vite-task:build
-hyperfine --warmup 3 --runs 30 'pnpm turbo:build' 'pnpm vite-task:build'
+nix develop -c sh scripts/hyperfine.sh
 ```
 
 For individual manual checks, use the root scripts, which only delegate to a runner:
