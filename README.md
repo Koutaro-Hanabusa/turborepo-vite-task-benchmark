@@ -19,7 +19,24 @@ Measured on 2026-12-18 on Apple M4, macOS 27.0.1, Node v24.20.0, with hyperfine 
 
 The raw measurements are in [`results/hyperfine/`](./results/hyperfine). Both runners are started from `node_modules/.bin`, so both include Node startup; Vite Task runs on Node and has no standalone binary. The script checks afterwards that every task is a full 3/3 cache hit.
 
-The longer protocol in `scripts/benchmark.mjs` (3 warmups, 30 runs, alternating order) gives the same picture; see [`results/benchmark.md`](./results/benchmark.md). Only local cache hits are measured; cold runs, remote caching, and CI are not.
+The longer protocol in `scripts/benchmark.mjs` (3 warmups, 30 runs, alternating order) gives the same picture for cache hits; see [`results/benchmark.md`](./results/benchmark.md).
+
+### Cache miss
+
+[`scripts/hyperfine-miss.sh`](./scripts/hyperfine-miss.sh) measures runs that execute every task and write the cache. Turbo gets `--cache=local:w`, which skips reading the cache but still writes it. Vite Task has no such flag, so `vp cache clean` clears its task cache before each run in hyperfine's `--prepare` step, which is not timed. Here Vite Task was faster for every task, and Turbo took 1.1–1.5x as long:
+
+| Task | Runner | Time | Min–max | Memory |
+| --- | --- | ---: | ---: | ---: |
+| lint | Turbo | 295 ms | 292–320 ms | 112 MiB |
+| | Vite Task | 242 ms | 235–252 ms | 112 MiB |
+| fmt | Turbo | 293 ms | 291–311 ms | 111 MiB |
+| | Vite Task | 241 ms | 236–301 ms | 112 MiB |
+| test | Turbo | 457 ms | 451–505 ms | 111 MiB |
+| | Vite Task | 409 ms | 397–423 ms | 113 MiB |
+| build | Turbo | 678 ms | 674–710 ms | 110 MiB |
+| | Vite Task | 460 ms | 453–494 ms | 112 MiB |
+
+The raw measurements are in [`results/hyperfine-miss/`](./results/hyperfine-miss). The script checks afterwards that every run executed all three package tasks. Remote caching and CI are not measured.
 
 ## Reproduce
 
@@ -46,7 +63,8 @@ The benchmark calls only `./node_modules/.bin/turbo` and `./node_modules/.bin/vp
 `scripts/benchmark.mjs` prepares and verifies both caches, alternates runner order, checks every timed invocation for 3/3 hits, and validates restored build artifacts. The numbers in the blog post come from hyperfine instead, to match how the other posts measure. Run it after `pnpm benchmark` has warmed both caches; it fetches hyperfine 2.0.0 with `nix run nixpkgs#hyperfine`:
 
 ```sh
-nix develop -c sh scripts/hyperfine.sh
+nix develop -c sh scripts/hyperfine.sh        # cache hits
+nix develop -c sh scripts/hyperfine-miss.sh   # cache misses
 ```
 
 For individual manual checks, use the root scripts, which only delegate to a runner:
